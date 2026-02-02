@@ -1,2 +1,1 @@
-# binary-LED-quiz-using-arduino
-Project 17
+# This project will display a number in binary using the 74HC595 chip connected to 8 LEDs, then will prompt the user to enter the number in decimal format and will tell them if they were correct or incorrect.
